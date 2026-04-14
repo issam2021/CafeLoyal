@@ -1,100 +1,49 @@
-# CafeLoyal - نظام نقاط الولاء للكافيهات
+# CafeLoyal - Loyalty Points System for Cafes
 
-**مشروع عقد ذكي على Arc Testnet** (من Circle)
+A simple and efficient **loyalty points smart contract** built on **Arc Testnet** by Circle.
 
-CafeLoyal هو نظام نقاط ولاء بسيط وفعال للكافيهات، يتيح لأصحاب الكافيه منح نقاط للعملاء عند كل شراء واستبدالها بمكافآت.
+CafeLoyal allows cafe owners to reward customers with points for every purchase and let customers redeem those points for rewards.
 
-### المميزات
-- منح نقاط للعملاء (`earnPoints`)
-- استبدال النقاط بمكافآت (`redeemPoints`)
-- عرض رصيد النقاط لأي عميل (`getPoints`)
-- دعم اسم الكافيه القابل للتعديل
-- تتبع إجمالي الإنفاق (قريباً)
+### Features
+- Award points to customers (`earnPoints`)
+- Redeem points for rewards (`redeemPoints`)
+- Check customer points balance (`getPoints`)
+- Track total customer spending
+- Update cafe name (owner only)
 
-### العقد المنشور على Arc Testnet
+### Deployed Contract
 
 **Network:** Arc Testnet  
 **Contract Address:**  
 `0xEFbbC8275f49Df0001aCcaDFE499C36d0a7F5642`
 
-**Explorer:** [اضغط هنا](https://testnet.arcscan.app/address/0xEFbbC8275f49Df0001aCcaDFE499C36d0a7F5642)
+**Block Explorer:** [View on ArcScan](https://testnet.arcscan.app/address/0xEFbbC8275f49Df0001aCcaDFE499C36d0a7F5642)
 
-### كيفية الاستخدام
+### How to Use
 
-#### 1. منح نقاط لعميل (من صاحب الكافيه)
+#### 1. Award Points (Cafe Owner)
 ```solidity
-earnPoints(customerAddress, 100)## Foundry
-redeemPoints(50)
-getPoints(customerAddress)
-**Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
+earnPoints(customerAddress, 150)redeemPoints(100)getPoints(customerAddress)
 
-Foundry consists of:
+Tech Stack
 
-- **Forge**: Ethereum testing framework (like Truffle, Hardhat and DappTools).
-- **Cast**: Swiss army knife for interacting with EVM smart contracts, sending transactions and getting chain data.
-- **Anvil**: Local Ethereum node, akin to Ganache, Hardhat Network.
-- **Chisel**: Fast, utilitarian, and verbose solidity REPL.
+Language: Solidity ^0.8.30
+Framework: Foundry
+Network: Arc Testnet (Circle)
+Gas Token: USDC
 
-## Documentation
 
-https://book.getfoundry.sh/
-
-## Usage
-
-### Build
-
-```shell
-$ forge build
-```
-
-### Test
-
-```shell
-$ forge test
-```
-
-### Format
-
-```shell
-$ forge fmt
-```
-
-### Gas Snapshots
-
-```shell
-$ forge snapshot
-```
-
-### Anvil
-
-```shell
-$ anvil
-```
-
-### Deploy
-
-```shell
-$ forge script script/Counter.s.sol:CounterScript --rpc-url <your_rpc_url> --private-key <your_private_key>
-```
-
-### Cast
-
-```shell
-$ cast <subcommand>
-```
-
-### Help
-
-```shell
-$ forge --help
-$ anvil --help
-$ cast --help
-```
-# تثبيت الـ dependencies
+Local Development
+# Install dependencies
 forge install
 
-# بناء المشروع
+# Build the project
 forge build
 
-# تشغيل الاختبارات
+# Run tests
 forge test
+
+
+About
+This project was developed as part of my activity on Arc Testnet to explore loyalty systems and real-world use cases for blockchain in the cafe industry.
+Built with ❤️ by issam2021
