@@ -1,5 +1,31 @@
-## Foundry
+# CafeLoyal - نظام نقاط الولاء للكافيهات
 
+**مشروع عقد ذكي على Arc Testnet** (من Circle)
+
+CafeLoyal هو نظام نقاط ولاء بسيط وفعال للكافيهات، يتيح لأصحاب الكافيه منح نقاط للعملاء عند كل شراء واستبدالها بمكافآت.
+
+### المميزات
+- منح نقاط للعملاء (`earnPoints`)
+- استبدال النقاط بمكافآت (`redeemPoints`)
+- عرض رصيد النقاط لأي عميل (`getPoints`)
+- دعم اسم الكافيه القابل للتعديل
+- تتبع إجمالي الإنفاق (قريباً)
+
+### العقد المنشور على Arc Testnet
+
+**Network:** Arc Testnet  
+**Contract Address:**  
+`0xEFbbC8275f49Df0001aCcaDFE499C36d0a7F5642`
+
+**Explorer:** [اضغط هنا](https://testnet.arcscan.app/address/0xEFbbC8275f49Df0001aCcaDFE499C36d0a7F5642)
+
+### كيفية الاستخدام
+
+#### 1. منح نقاط لعميل (من صاحب الكافيه)
+```solidity
+earnPoints(customerAddress, 100)## Foundry
+redeemPoints(50)
+getPoints(customerAddress)
 **Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
 
 Foundry consists of:
@@ -64,3 +90,11 @@ $ forge --help
 $ anvil --help
 $ cast --help
 ```
+# تثبيت الـ dependencies
+forge install
+
+# بناء المشروع
+forge build
+
+# تشغيل الاختبارات
+forge test
